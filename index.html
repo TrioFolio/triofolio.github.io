@@ -6,6 +6,15 @@
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light">
 <meta name="description" content="TrioFolio: practical books and keepsake journals from Aplomb Press, Tilia House and AlcorStead.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://triofolio.github.io/">
+<meta property="og:title" content="TrioFolio · Three Independent Imprints">
+<meta property="og:description" content="Books for focus, family &amp; fresh starts.">
+<meta property="og:image" content="https://triofolio.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F3A52'/%3E%3Cpath d='M7 8h5v17H7zm6.5-2h5v19h-5zm6.5 4h5v15h-5z' fill='%23F8F5EE'/%3E%3C/svg%3E">
 <title>TrioFolio · Three Independent Imprints</title>
 <style>
   :root{
@@ -279,7 +288,7 @@
       summary: "100 tender prompts across six chapters + free notes & framed photo pages.",
       specs: "6 × 9 in · 120 pages · Cream paper · Paperback",
       status: "Launching Jan 2027",
-      url: "" // Paste https://www.amazon.com/dp/ASIN once live
+      price: "$11.99", bestFor: "A keepsake gift for Mom", url: "" // Paste https://www.amazon.com/dp/ASIN once live
     },
     {
       imprint: "tilia", market: "US", code: "EN_02", series: "Moments to Remember",
@@ -287,7 +296,7 @@
       summary: "100 heartfelt prompts across six chapters + free notes & framed photo pages.",
       specs: "6 × 9 in · 120 pages · Cream paper · Paperback",
       status: "Launching Jan 2027",
-      url: "" // Paste https://www.amazon.com/dp/ASIN once live
+      price: "$11.99", bestFor: "A keepsake gift for Dad", url: "" // Paste https://www.amazon.com/dp/ASIN once live
     },
 
     // AlcorStead — US
@@ -435,8 +444,9 @@
             <div class="details-body">
               <div class="meta">${b.summary}</div>
               <div class="meta"><b>Specs:</b> ${b.specs}</div>
+              ${b.bestFor ? `<div class="meta"><b>Best for:</b> ${b.bestFor}</div>` : ""}
               ${b.url
-                ? `<a class="btn" href="${b.url}" target="_blank" rel="noopener noreferrer">View on Amazon</a>`
+                ? `<a class="btn" href="${b.url}" target="_blank" rel="noopener noreferrer">${b.price ? "Paperback · " + b.price : "View on Amazon"}</a>`
                 : `<span class="meta">Amazon link will be added upon launch.</span>`
               }
             </div>
